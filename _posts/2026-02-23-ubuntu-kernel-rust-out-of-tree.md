@@ -31,6 +31,8 @@ sudo ln -s linux-lib-rust-6.17.0-14-generic  linux-hwe-6.17-lib-rust-6.17.0-14-g
 Then comes to compiler. If using a different compiler to that when compiling kernel,
 build script complains:
 
+<!-- more -->
+
 ```text
   RUSTC [M] rust_out_of_tree.o
 error[E0514]: found crate `core` compiled by an incompatible version of rustc
