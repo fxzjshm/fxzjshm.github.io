@@ -83,6 +83,8 @@ Selection of environment variables is assisted by Qwen 4 35B-A3B and Deepseek V4
 
 ## Potential quirk
 
+<!-- more -->
+
 Notice
 
 ```text
